@@ -163,3 +163,5 @@ We welcome patches, especially:
 - Protocol-level fixes. These belong upstream in [`smartthings-local`](https://github.com/QuiteYellow/SmartThings-Local). Fixes to entities, setup, the coordinator or the registry belong here.
 
 Please don't include real device UUIDs, MAC addresses, serial numbers, IP addresses or private keys in a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) covers the dev environment, the checks to run, the repo layout, and the rules for comments and commits.
+
+Before opening a pull request, read the [pull request guide](docs/pull-requests.md). The PR template follows it.
